@@ -1,0 +1,5 @@
+- insert:
+    - id: al-main
+      name: "@xyb-community/light-chain-amyloidosis-workbench"
+      config:
+        root: !!js dshHomePath('al-amyloidosis')

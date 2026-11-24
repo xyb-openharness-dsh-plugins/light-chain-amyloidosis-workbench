@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/light-chain-amyloidosis-workbench",
+  "title": "小轻宝 ALPal · 系统性轻链淀粉样变性工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/light-chain-amyloidosis-workbench",
+  "description": "面向系统性轻链淀粉样变性（AL Amyloidosis · 小轻宝 ALPal · NCCN #30）患者与照护者的本机优先工作台：刚果红/质谱 AL 分型与 t(11;14) FISH、Mayo 心脏/肾脏分期原话、dFLC/NT-proBNP/hs-cTnT/24h尿蛋白/eGFR/ALP/晨起体重/浮肿低血压自评 4 组 8 项指标与一图秀、Dara-CyBorD/维奈克拉/ASCT 治疗历程与限液防跌倒专护",
+  "slug": "light-chain-amyloidosis-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "系统性 AL 型轻链淀粉样变性患者本人与授权家属照护者；覆盖初诊分型、一线 Dara-CyBorD/ASCT 与心肾脏器长期康复随访",
+  "scenario": "患者整理血清 dFLC 游离轻链差值、NT-proBNP 与 hs-cTnT、24h 尿蛋白与 eGFR、晨起体重与浮肿/体位性低血压日志、化疗与靶向治疗节点，检索临床试验并准备复诊问题",
+  "coreFlow": [
+    "选择本地资料目录并登记 dFLC、心肌标志物、肾功尿蛋白与刚果红/FISH 报告",
+    "核对指标与医生确认分期（Mayo 原话），形成多指标归一化一图秀",
+    "录入并回顾 Dara-CyBorD/维奈克拉/ASCT/利尿支持等治疗事件",
+    "检索系统性 AL 淀粉样变性临床试验（三要素+评分方块，排除健康人群/预防性疫苗）",
+    "准备复诊问题清单并严格隔离私密感受记录"
+  ],
+  "completion": "完整 9 大一级菜单与 26 条叶子路由、CSS 类覆盖率门禁与前端语法门禁通过、视觉截图对齐小粉宝/小槿宝基线、三套浏览器探针通过并装入 DSH Desktop"
+}
