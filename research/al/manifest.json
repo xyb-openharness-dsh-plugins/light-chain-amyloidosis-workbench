@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "disease": "Systemic Light Chain (AL) Amyloidosis",
+  "diseaseZh": "系统性轻链淀粉样变性（AL 型）",
+  "workbench": "小轻宝 ALPal",
+  "snapshotDate": "2026-11-24",
+  "retrievedAt": "2026-11-24T15:11:47.006Z",
+  "source": "ClinicalTrials.gov API v2",
+  "recordCount": 272,
+  "dbCount": 272,
+  "sourceStatusRows": 3,
+  "counts": {
+    "total": 272,
+    "recruiting": 48,
+    "notYetRecruiting": 11,
+    "activeNotRecruiting": 16,
+    "completed": 134,
+    "interventional": 221,
+    "observational": 50,
+    "chinaSites": 41,
+    "chinaRecruiting": 21,
+    "phase1": 75,
+    "phase2": 110,
+    "phase3": 37,
+    "antiCD38": 51,
+    "t1114Bcl2": 11,
+    "antiFibril": 48,
+    "bcma": 31
+  },
+  "exclusionRules": [
+    "仅保留条件或标题明确指向系统性 AL / 轻链 / 原发性淀粉样变性的登记研究",
+    "排除健康受试者试验与预防性疫苗研究",
+    "排除明确仅针对非 AL 型淀粉样变性的研究"
+  ],
+  "files": {
+    "trials.jsonl": {
+      "sha256": "06b03d927e65d3c4d54126a11b2b730d5c1faa11f3e8625c2bdda82cda151331",
+      "bytes": 1053984
+    },
+    "trials.sqlite": {
+      "sha256": "a869632eca98c268f5ad66b0e1a718d70f5632b23573bb82b9dd31cedc858cdb",
+      "bytes": 352256
+    },
+    "SUMMARY.md": {
+      "sha256": "4d8745a54c6a24865355dba3f9fabcf7960c46ed79c1a6284325428d45d1e26c",
+      "bytes": 7324
+    }
+  }
+}
